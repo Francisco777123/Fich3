@@ -4,4 +4,10 @@ ihi  hjo
 ih oih hg
 ~
 ihoipº
-kopjpok kh likl
+kopjpo
+da 
+
+k kh likl
+
+
+adapodaod
